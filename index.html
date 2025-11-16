@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Student Calculator</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel="stylesheet" href="https://pyscript.net/latest/pyscript.css" />
+    <script defer src="https://pyscript.net/latest/pyscript.js"></script>
+    <style>
+        body { background: #f0faff; font-family: Arial, sans-serif; }
+        .container { width: 420px; margin: 35px auto; background: white; padding: 25px; border-radius: 14px; border: 2px solid #7bb3e1; }
+        h2 { text-align: center; color: #1a4e7a; margin-bottom: 15px; }
+        label { color: #1a4e7a; font-weight: bold; }
+        input { width: 95%; padding: 7px; margin-bottom: 12px; border: 1px solid #9ac3e8; border-radius: 5px; }
+        button { width: 100%; padding: 10px; background: #1a4e7a; color: white; border: none; border-radius: 5px; margin-top: 10px; cursor: pointer; }
+        .output-box { margin-top: 20px; background: #e7efff; padding: 15px; border-radius: 10px; border: 1px solid #9ac3e8; display: none; }
+        .gwa-box { background: #ffe7a8; padding: 10px; margin-top: 12px; text-align: center; border-radius: 8px; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Student Grade Calculator</h2>
+
+        <label for="first">First Name</label>
+        <input type="text" id="first">
+
+        <label for="last">Last Name</label>
+        <input type="text" id="last">
+
+        <label for="science">Science</label>
+        <input type="number" id="science">
+
+        <label for="math">Math</label>
+        <input type="number" id="math">
+
+        <label for="english">English</label>
+        <input type="number" id="english">
+
+        <label for="filipino">Filipino</label>
+        <input type="number" id="filipino">
+
+        <label for="ict">ICT</label>
+        <input type="number" id="ict">
+
+        <label for="pe">PE</label>
+        <input type="number" id="pe">
+
+        <button id="calcBtn">Calculate GWA</button>
+
+        <div id="output" class="output-box"></div>
+    </div>
+
+    <py-script src="main.py"></py-script>
+</body>
+</html>
